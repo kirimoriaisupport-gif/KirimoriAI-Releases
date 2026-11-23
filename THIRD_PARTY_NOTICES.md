@@ -1,19 +1,16 @@
 # Kirimori AI 第三者ソフトウェア案内
 
-更新日: 2026年8月9日
+更新日: 2026年11月23日
 
 Kirimori AIには、HarakoAI以外の権利者が提供するソフトウェアが含まれます。各ソフトウェアには、それぞれのライセンスが適用されます。Kirimori AIの利用規約は、第三者ライセンスで認められた権利を制限しません。
 
 ## 動画処理
 
-### FFmpeg 8.1.2 essentials build
+### FFmpeg 9.1 Kirimori AIビルド
 
-- 配布元: https://www.gyan.dev/ffmpeg/builds/
-- 対応ソース: https://github.com/FFmpeg/FFmpeg/commit/38b88335f9
-- ライセンス: GNU General Public License version 3
-- 利用方法: `ffmpeg.exe`と`ffprobe.exe`を独立したコマンドラインプログラムとして呼び出します。
+Kirimori AIは、公式の安定版FFmpeg 9.1を基にした `ffmpeg.exe` と `ffprobe.exe` を独立したコマンドラインプログラムとして呼び出します。FFmpegのライセンスはGNU General Public License version 3またはそれ以降です。[FFmpeg公式](https://ffmpeg.org/download.html)
 
-完全なGPLv3本文は`LICENSE-FFmpeg-GPLv3.txt`、ビルド情報と入手先は`FFmpeg-SOURCE.txt`を確認してください。
+本体のReleaseには、GPLv3本文、同梱DLLごとのライセンスと対応ソースを案内する `FFmpeg-SOURCE.txt`、および対応ソースZIPが揃っています。[Kirimori AI v1.0.6 Release](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/v1.0.6) · [FFmpeg対応ソースZIP](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/download/v1.0.6/KirimoriAI-FFmpeg-9.1-qa1-Sources.zip)
 
 ## 3D表示
 
@@ -34,4 +31,3 @@ Kirimori AIはTauri 2とRustの依存crateを使用します。Windows x64公開
 ## 任意導入のAIエンジン
 
 STT・TTSは本体とは別の任意パックです。各パック内の`THIRD_PARTY_NOTICES.md`とライセンスフォルダを確認してください。外部LLM API、LM Studio、利用者が追加したモデルや素材には、それぞれの提供元の利用条件が適用されます。
-

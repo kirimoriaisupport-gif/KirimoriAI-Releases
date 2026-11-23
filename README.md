@@ -11,7 +11,9 @@
 
 初めて導入する場合は、説明と必要ファイルをまとめて確認できるBOOTH版がおすすめです。GitHub Releasesでも同じ正式版を配布します。
 
-現在の本体正式版は **v1.0.5**、TTSセットアップは **[v0.2.9](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/tts-v0.2.9)** です。本体とSTTの再導入は不要で、TTS v0.2.8以前からはTTSパックを別途更新してください。
+現在の本体正式版は **[v1.0.6](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/v1.0.6)** です。同梱のFFmpegとffprobeを9.1に更新しました。TTSセットアップ **[v0.2.9](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/tts-v0.2.9)** とSTT v1.9.1を導入済みの場合は、本体だけ更新してください。TTS v0.2.8以前からはTTSパックも別途更新してください。
+
+同梱FFmpegのソース、依存DLLのソース、ビルド手順は本体Releaseにあります。[FFmpegの対応ソースZIP](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/download/v1.0.6/KirimoriAI-FFmpeg-9.1-qa1-Sources.zip)
 
 ## 主な機能
 
@@ -47,7 +49,7 @@ SACとSmartScreenの警告は別の仕組みです。表示された警告名を
 
 ## インストール
 
-1. Release assetsにある `KirimoriAI_1.0.5_x64-setup.exe` を実行します。
+1. Release assetsにある `KirimoriAI_1.0.6_x64-setup.exe` を実行します。
 2. Windowsの案内に従ってインストールします。
 3. 動画・静止画・スライドを読み込み、STEP 5からMP4を書き出します。
 
@@ -55,7 +57,7 @@ GitHubが自動表示する「Source code (zip)」はアプリのインストー
 
 ## 任意の音声エンジン
 
-次の任意パックを配布します。TTSは[TTS専用Release](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/tts-v0.2.9)、STTは本体v1.0.5のReleaseから取得してください。
+次の任意パックを配布します。TTSは[TTS専用Release](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/tts-v0.2.9)、STTは本体v1.0.6のReleaseから取得してください。
 
 - `KirimoriAI-STT-whispercpp-ja-v1.9.1.zip`: 別録り音声の文字起こし
 - `KirimoriAI-IrodoriTTS-Setup-v0.2.9.zip`: Irodori-TTS V4によるAI読み上げ
