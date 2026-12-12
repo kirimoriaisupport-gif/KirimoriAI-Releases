@@ -4,6 +4,10 @@
 
 このリポジトリは、Kirimori AIの公式リリース、更新情報、利用条件を案内するためのものです。アプリ本体のソースコード公開用リポジトリではありません。
 
+## AIから動画を作る
+
+Windows版の本体とTTSを導入し、ローカルでコマンドを実行できるAIに「インストール先の docs/render-guide-ja.md と templates/render-job.example.json を読んで、kirimori-render.exe でこの画像と台本を縦動画にして」と依頼できます。公開版同梱の2Dキャラクターと話者に対応。外部AIに許可するファイルと作業範囲をご確認ください。
+
 ## 配布ページ
 
 - [BOOTH（無料版・任意の音声エンジンパック）](https://harako-ai.booth.pm/items/8701956)
@@ -11,9 +15,9 @@
 
 初めて導入する場合は、説明と必要ファイルをまとめて確認できるBOOTH版がおすすめです。GitHub Releasesでも同じ正式版を配布します。
 
-現在の本体正式版は **[v1.1.0](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/v1.1.0)** です。動画の長さに合わせてAI台本の参照画像数を自動調整します。字幕の切り替え、セリフの一括調整、キャラクター保存を改善し、画面上部に「新規で開く」を追加しました。TTSセットアップ **[v0.2.9](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/tts-v0.2.9)** とSTT v1.9.1を導入済みの場合は、本体だけ更新してください。TTS v0.2.8以前からはTTSパックも別途更新してください。
+現在の本体正式版は **[v1.1.1](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/v1.1.1)** です。AIエージェントやスクリプトから、背景画像1枚と台本で読み上げ・口パク・字幕付きの縦動画を作れるようになりました。MP4と再編集用のプロジェクトを保存できます。TTSセットアップ **[v0.2.9](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/tts-v0.2.9)** とSTT v1.9.1を導入済みの場合は、本体だけ更新してください。TTS v0.2.8以前からはTTSパックも別途更新してください。
 
-同梱FFmpegのソース、依存DLLのソース、ビルド手順は本体Releaseにあります。[FFmpegの対応ソースZIP](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/download/v1.1.0/KirimoriAI-FFmpeg-9.1-qa1-Sources.zip)
+同梱FFmpegのソース、依存DLLのソース、ビルド手順は本体Releaseにあります。[FFmpegの対応ソースZIP](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/download/v1.1.1/KirimoriAI-FFmpeg-9.1-qa1-Sources.zip)
 
 ## 主な機能
 
@@ -49,7 +53,7 @@ SACとSmartScreenの警告は別の仕組みです。表示された警告名を
 
 ## インストール
 
-1. Release assetsにある `KirimoriAI_1.1.0_x64-setup.exe` を実行します。
+1. Release assetsにある `KirimoriAI_1.1.1_x64-setup.exe` を実行します。
 2. Windowsの案内に従ってインストールします。
 3. 動画・静止画・スライドを読み込み、STEP 5からMP4を書き出します。
 
@@ -57,7 +61,7 @@ GitHubが自動表示する「Source code (zip)」はアプリのインストー
 
 ## 任意の音声エンジン
 
-次の任意パックを配布します。TTSは[TTS専用Release](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/tts-v0.2.9)、STTは本体v1.1.0のReleaseから取得してください。
+次の任意パックを配布します。TTSは[TTS専用Release](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/tts-v0.2.9)、STTは本体v1.1.1のReleaseから取得してください。
 
 - `KirimoriAI-STT-whispercpp-ja-v1.9.1.zip`: 別録り音声の文字起こし
 - `KirimoriAI-IrodoriTTS-Setup-v0.2.9.zip`: Irodori-TTS V4によるAI読み上げ
@@ -94,7 +98,7 @@ AI台本は任意機能です。右上の歯車から、OpenAI互換Chat Complet
 
 モデル名、利用上限、無料枠、URLは提供元の更新で変わる場合があります。利用時は各サービスの公式情報も確認してください。
 
-外部APIを使用した場合、台本用の文章と最大8枚の代表フレームが指定した接続先へ送信されます。動画本体は送信しません。
+外部APIを使用した場合、台本用の文章と代表画像（動画は最大24枚、静止画スライドや混在素材は最大8枚）が指定した接続先へ送信されます。動画本体は送信しません。
 
 ## 利用条件とプライバシー
 

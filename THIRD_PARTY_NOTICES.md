@@ -10,7 +10,7 @@ Kirimori AIには、HarakoAI以外の権利者が提供するソフトウェア�
 
 Kirimori AIは、公式の安定版FFmpeg 9.1を基にした `ffmpeg.exe` と `ffprobe.exe` を独立したコマンドラインプログラムとして呼び出します。FFmpegのライセンスはGNU General Public License version 3またはそれ以降です。[FFmpeg公式](https://ffmpeg.org/download.html)
 
-本体のReleaseには、GPLv3本文、同梱DLLごとのライセンスと対応ソースを案内する `FFmpeg-SOURCE.txt`、および対応ソースZIPが揃っています。[Kirimori AI v1.1.0 Release](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/v1.1.0) · [FFmpeg対応ソースZIP](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/download/v1.1.0/KirimoriAI-FFmpeg-9.1-qa1-Sources.zip)
+本体のReleaseには、GPLv3本文、同梱DLLごとのライセンスと対応ソースを案内する `FFmpeg-SOURCE.txt`、および対応ソースZIPが揃っています。[Kirimori AI v1.1.1 Release](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/v1.1.1) · [FFmpeg対応ソースZIP](https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/download/v1.1.1/KirimoriAI-FFmpeg-9.1-qa1-Sources.zip)
 
 ## 3D表示
 

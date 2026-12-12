@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "latestVersion": "1.1.0",
-  "publishedAt": "2026-12-12T05:06:45Z",
-  "title": "Kirimori AI v1.1.0",
+  "latestVersion": "1.1.1",
+  "publishedAt": "2026-12-12T05:59:48Z",
+  "title": "Kirimori AI v1.1.1",
   "notes": [
-    "動画の長さに合わせてAI台本の参照画像数を自動調整します。字幕の切り替え、セリフの一括調整、キャラクター保存を改善し、画面上部に「新規で開く」を追加しました。",
+    "AIエージェントやスクリプトから、背景画像1枚と台本で読み上げ・口パク・字幕付きの縦動画を作れるようになりました。MP4と再編集用のプロジェクトを保存できます。",
     "Kirimori AIを終了してから、本体のインストーラーを実行してください。",
     "TTS v0.2.9とSTT v1.9.1を導入済みの場合は、本体だけ更新してください。"
   ],
-  "downloadUrl": "https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/v1.1.0",
+  "downloadUrl": "https://github.com/kirimoriaisupport-gif/KirimoriAI-Releases/releases/tag/v1.1.1",
   "engines": {
     "tts": "0.2.9",
     "stt": "1.9.1"
